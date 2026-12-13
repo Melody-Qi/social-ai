@@ -1,5 +1,24 @@
 # Social AI
 
+## At a glance
+
+Social AI is a React frontend for posting text and media, browsing a feed,
+generating images, and searching posts. The Go/Elasticsearch backend is a
+separate codebase and is **not** included in this repository. Reviewers can
+start with the [feature list](#features), [search design](#search), and
+[local setup](#running-it).
+
+| Capability | Implementation in this repository |
+| --- | --- |
+| Feed and posting | React components and API integration |
+| Search UI | Keyword, user, and semantic search modes |
+| Image generation | Provider selection, fallback, and circuit breaker |
+| Authentication | Token handling and guarded routes |
+
+**Scope:** Frontend code can be built independently, but live posting and search
+require the separate backend and its configured services. This is a course
+project rather than a hosted production application.
+
 A small social web app: sign up, post text and photos, browse a collection, and
 search it. Built as the frontend half of a course project (Social AI), and kept
 as a working reference for the patterns it uses rather than as a finished
